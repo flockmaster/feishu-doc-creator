@@ -1,0 +1,6 @@
+{
+  "app_id": "your_feishu_app_id",
+  "app_secret": "your_feishu_app_secret",
+  "user_mobile_to_add": "your_mobile_number",
+  "owner_open_id": "your_feishu_open_id"
+}

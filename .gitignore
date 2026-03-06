@@ -1,0 +1,10 @@
+# 敏感配置 - 绝对不要提交真实密钥
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
